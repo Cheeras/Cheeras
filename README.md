@@ -11,6 +11,7 @@ Building scalable automation frameworks, reliable testing solutions, and AI-powe
 
 [![GitHub](https://img.shields.io/badge/GitHub-Cheeras-181717?style=for-the-badge&logo=github)](https://github.com/Cheeras)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shankarcheerala/)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@shankarcheerala9)
 
 </div>
 
