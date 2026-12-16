@@ -5,7 +5,7 @@
 
 ### Senior QA Automation Engineer | Test Automation Specialist | AI in Testing
 
-**13+ Years of Experience in Software Quality Engineering**
+**12 Years of Experience in Software Quality Engineering**
 
 Building scalable automation frameworks, reliable testing solutions, and AI-powered QA workflows.
 
